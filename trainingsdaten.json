@@ -1,0 +1,2616 @@
+{
+  "exercises": [
+    {
+      "id": "kniebeugen",
+      "name": "Kniebeugen (Bodyweight-Squats)",
+      "category": "Kraft",
+      "duration": 5,
+      "equipment": [
+        "Kein Gerät",
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "balance"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Beine",
+        "Gesäß",
+        "Rumpf"
+      ],
+      "image": "seated",
+      "description": "Kontrollierte Kniebeuge für Beine und Gesäß.",
+      "steps": [
+        "Füße etwa schulterbreit aufstellen.",
+        "Hüfte nach hinten und unten bewegen.",
+        "Knie in Richtung Zehenspitzen führen.",
+        "Kontrolliert wieder aufrichten."
+      ],
+      "variants": "An Stuhl oder Wand leicht, oder Mini-Kniebeuge.",
+      "easyVariant": "An einem stabilen Stuhl hinsetzen und aufstehen oder nur eine kleine Mini-Kniebeuge ausführen.",
+      "hardVariant": "Langsamere Abwärtsphase, mehr Wiederholungen oder eine tiefere kontrollierte Kniebeuge.",
+      "contraindications": [
+        "Akute Knie- oder Hüftschmerzen",
+        "Instabilität ohne sichere Stütze"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12"
+      },
+      "substitutions": [
+        "wand-squats",
+        "sit-to-stand"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "compound": true,
+      "movementPattern": "squat",
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "detailedDescription": {
+        "start": "Stelle dich stabil und ungefähr schulterbreit hin; die Fußspitzen dürfen leicht nach außen zeigen.",
+        "steps": [
+          "Füße etwa schulterbreit aufstellen.",
+          "Hüfte nach hinten und unten bewegen.",
+          "Knie in Richtung Zehenspitzen führen.",
+          "Kontrolliert wieder aufrichten."
+        ],
+        "technique": "Verteile das Gewicht über die ganzen Füße, halte den Rücken möglichst neutral und bewege die Knie in Richtung der Fußspitzen. Atme beim Aufrichten aus.",
+        "safety": "Nur so tief gehen, wie es kontrolliert und schmerzfrei möglich ist."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "wand-squats",
+      "name": "Wand-Squats",
+      "category": "Kraft",
+      "duration": 5,
+      "equipment": [
+        "Wand"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel"
+      ],
+      "limitations": [
+        "joint",
+        "balance"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Oberschenkel",
+        "Gesäß",
+        "Rumpf"
+      ],
+      "image": "wall",
+      "description": "Schonende Kniebeuge mit Wandführung.",
+      "steps": [
+        "Rücken an die Wand legen.",
+        "Füße etwas vorgestreckt aufstellen.",
+        "Kontrolliert in einen Sitz gleiten.",
+        "Über die Füße wieder hochdrücken."
+      ],
+      "variants": "Beugewinkel und Tiefe reduzieren.",
+      "easyVariant": "Nur einen kleinen Beugewinkel nutzen und die Wand als Führung verwenden.",
+      "hardVariant": "Beugewinkel leicht erhöhen oder die Haltezeit am tiefsten Punkt verlängern.",
+      "contraindications": [
+        "Akute Kniebeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12"
+      },
+      "substitutions": [
+        "sit-to-stand",
+        "kniebeugen"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "compound": true,
+      "movementPattern": "squat",
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "detailedDescription": {
+        "start": "Stelle dich mit dem Rücken an eine stabile Wand; die Füße stehen etwas davor.",
+        "steps": [
+          "Rücken an die Wand legen.",
+          "Füße etwas vorgestreckt aufstellen.",
+          "Kontrolliert in einen Sitz gleiten.",
+          "Über die Füße wieder hochdrücken."
+        ],
+        "technique": "Rutsche langsam ein kleines Stück abwärts und drücke dich anschließend über beide Füße zurück. Vermeide ein abruptes Absinken.",
+        "safety": "Bei Kniebeschwerden nur eine geringe Tiefe wählen."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Glute Bridge",
+      "category": "Kraft",
+      "duration": 5,
+      "equipment": [
+        "Matte"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "back",
+        "joint"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Gesäß",
+        "Hintere Oberschenkel",
+        "Rumpf"
+      ],
+      "image": "floor",
+      "description": "Beckenheben in Rückenlage.",
+      "steps": [
+        "Rückenlage mit angewinkelten Knien.",
+        "Füße hüftbreit aufstellen.",
+        "Becken kontrolliert heben.",
+        "Oben kurz halten und langsam absenken."
+      ],
+      "variants": "Nur kleines Beckenheben oder einbeinige Variante für Trainierte.",
+      "easyVariant": "Nur wenig Beckenheben und ohne Haltezeit ausführen.",
+      "hardVariant": "Haltezeit oben verlängern oder einbeinige Variante wählen.",
+      "contraindications": [
+        "Akute Rückenschmerzen in Rückenlage"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "10–15"
+      },
+      "substitutions": [
+        "bird-dog"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "compound": false,
+      "movementPattern": "hinge",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "lying"
+      ],
+      "detailedDescription": {
+        "start": "Lege dich auf den Rücken, stelle beide Füße auf und lege die Arme locker neben den Körper.",
+        "steps": [
+          "Rückenlage mit angewinkelten Knien.",
+          "Füße hüftbreit aufstellen.",
+          "Becken kontrolliert heben.",
+          "Oben kurz halten und langsam absenken."
+        ],
+        "technique": "Spanne das Gesäß an, hebe das Becken kontrolliert und senke es Wirbel für Wirbel wieder ab. Atme ruhig weiter.",
+        "safety": "Bei eingeschränkter Beinbelastbarkeit nur nach fachlicher Freigabe."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true
+    },
+    {
+      "id": "unterarmstuetz",
+      "name": "Unterarmstütz (Plank)",
+      "category": "Kraft",
+      "duration": 3,
+      "equipment": [
+        "Matte"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "back",
+        "joint"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Rumpf",
+        "Schultern"
+      ],
+      "image": "floor",
+      "description": "Stabile Rumpfhaltung auf Unterarmen.",
+      "steps": [
+        "Unterarme und Zehenspitzen oder Knie aufsetzen.",
+        "Körper in einer Linie halten.",
+        "Rumpf und Gesäß anspannen.",
+        "Kurz halten und kontrolliert lösen."
+      ],
+      "variants": "Auf Knien oder erhöht; Wandstütz für Einsteiger.",
+      "easyVariant": "Auf den Knien oder an einer Wand in einer stabilen Position halten.",
+      "hardVariant": "Haltedauer verlängern oder Unterarme auf den Boden senken.",
+      "contraindications": [
+        "Akute Schulter-, Ellenbogen- oder Handgelenkbeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "time": "15–30 Sekunden"
+      },
+      "substitutions": [
+        "wandliegestuetze"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "secondaryMuscles": [
+        "Schultern & Arme"
+      ],
+      "compound": false,
+      "movementPattern": "core",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "lying"
+      ],
+      "detailedDescription": {
+        "start": "Positioniere die Unterarme unter den Schultern und wähle eine stabile Stützposition.",
+        "steps": [
+          "Unterarme und Zehenspitzen oder Knie aufsetzen.",
+          "Körper in einer Linie halten.",
+          "Rumpf und Gesäß anspannen.",
+          "Kurz halten und kontrolliert lösen."
+        ],
+        "technique": "Spanne Bauch und Gesäß leicht an, halte den Rumpf möglichst gerade und atme kontinuierlich. Beende die Haltung, bevor die Körperposition zusammenfällt.",
+        "safety": "Nicht ins Hohlkreuz sinken oder die Luft anhalten."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false
+    },
+    {
+      "id": "liegestuetze",
+      "name": "Liegestütze",
+      "category": "Kraft",
+      "duration": 5,
+      "equipment": [
+        "Wand",
+        "Bank",
+        "Matte",
+        "Kein Gerät"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "back"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Brust",
+        "Trizeps",
+        "Schultern",
+        "Rumpf"
+      ],
+      "image": "wall",
+      "description": "Liegestütz in der passenden Belastungsvariante.",
+      "steps": [
+        "Hände etwas breiter als Schulterbreite aufsetzen.",
+        "Körper gerade halten.",
+        "Brust kontrolliert senken.",
+        "Über die Hände wieder drücken."
+      ],
+      "variants": "An Wand, Tisch oder Boden; weniger Wiederholungen.",
+      "easyVariant": "Mit wand- oder tischhoher Stütze ausführen.",
+      "hardVariant": "Eine niedrigere Unterlage wählen oder Wiederholungen erhöhen.",
+      "contraindications": [
+        "Akute Schulter- oder Handgelenkbeschwerden"
+      ],
+      "dose": {
+        "sets": 3,
+        "reps": "8–15"
+      },
+      "substitutions": [
+        "wandliegestuetze"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Brust",
+        "Schultern & Arme"
+      ],
+      "secondaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "compound": true,
+      "movementPattern": "push",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Setze die Hände etwas breiter als schulterbreit auf und richte den Körper in einer stabilen Linie aus.",
+        "steps": [
+          "Hände etwas breiter als Schulterbreite aufsetzen.",
+          "Körper gerade halten.",
+          "Brust kontrolliert senken.",
+          "Über die Hände wieder drücken."
+        ],
+        "technique": "Beuge die Arme langsam, führe die Brust in Richtung Unterlage und drücke dich kontrolliert zurück. Atme beim Hochdrücken aus.",
+        "safety": "Die Variante an einer Wand oder erhöhten Fläche kann die Belastung reduzieren."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "wandliegestuetze",
+      "name": "Wandliegestütze",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Wand"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "back"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Brust",
+        "Trizeps",
+        "Schultern"
+      ],
+      "image": "wall",
+      "description": "Sehr schonende Oberkörperübung an der Wand.",
+      "steps": [
+        "Hände in Brusthöhe an die Wand legen.",
+        "Mit gestrecktem Rumpf nähern.",
+        "Oberkörper kontrolliert zur Wand bewegen.",
+        "Wieder wegdrücken."
+      ],
+      "variants": "Abstand zur Wand vergrößern oder verkleinern.",
+      "easyVariant": "Mit geringem Abstand zur Wand und kleiner Bewegungsweite ausführen.",
+      "hardVariant": "Abstand zur Wand vergrößern oder Wiederholungen erhöhen.",
+      "contraindications": [
+        "Akute Schulterbeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12"
+      },
+      "substitutions": [
+        "liegestuetze"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Brust",
+        "Schultern & Arme"
+      ],
+      "secondaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "compound": true,
+      "movementPattern": "push",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Stelle dich mit Blick zur Wand und lege die Hände auf Brusthöhe an.",
+        "steps": [
+          "Hände in Brusthöhe an die Wand legen.",
+          "Mit gestrecktem Rumpf nähern.",
+          "Oberkörper kontrolliert zur Wand bewegen.",
+          "Wieder wegdrücken."
+        ],
+        "technique": "Beuge die Ellenbogen kontrolliert, führe den Oberkörper zur Wand und drücke dich wieder weg. Halte den Körper möglichst gerade.",
+        "safety": "Nur verwenden, wenn sicheres Stehen möglich ist."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "superman",
+      "name": "Superman",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Matte"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel"
+      ],
+      "limitations": [
+        "back",
+        "joint"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Rückenstrecker",
+        "Gesäß",
+        "Rumpf"
+      ],
+      "image": "floor",
+      "description": "Sanftes Anheben von Armen und Beinen.",
+      "steps": [
+        "Bauchlage einnehmen.",
+        "Arme und Beine locker ausstrecken.",
+        "Arme und Beine leicht anheben.",
+        "Kurz halten und kontrolliert absenken."
+      ],
+      "variants": "Nur Arme oder nur Beine anheben.",
+      "easyVariant": "Nur Arme oder nur Beine leicht anheben.",
+      "hardVariant": "Arme und Beine gemeinsam anheben und die Haltezeit verlängern.",
+      "contraindications": [
+        "Akute starke Rückenschmerzen"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "6–10"
+      },
+      "substitutions": [
+        "tot-blatt"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Rücken"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "back",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "lying"
+      ],
+      "detailedDescription": {
+        "start": "Lege dich auf den Bauch, strecke Arme und Beine bequem aus und richte den Blick zum Boden.",
+        "steps": [
+          "Bauchlage einnehmen.",
+          "Arme und Beine locker ausstrecken.",
+          "Arme und Beine leicht anheben.",
+          "Kurz halten und kontrolliert absenken."
+        ],
+        "technique": "Hebe die Arme oder Beine nur wenige Zentimeter an, halte kurz und senke langsam ab. Die Bewegung bleibt klein und kontrolliert.",
+        "safety": "Bei Rückenbeschwerden die Bewegung fachlich abklären."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false
+    },
+    {
+      "id": "bird-dog",
+      "name": "Bird Dog",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Matte"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel"
+      ],
+      "limitations": [
+        "back",
+        "joint",
+        "balance"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Rumpf",
+        "Rücken",
+        "Gesäß"
+      ],
+      "image": "floor",
+      "description": "Stabilisierung in Vierfüßlerposition.",
+      "steps": [
+        "Vierfüßlerstand einnehmen.",
+        "Gegenüberliegenden Arm und Bein ausstrecken.",
+        "Becken ruhig halten.",
+        "Kontrolliert wechseln."
+      ],
+      "variants": "Nur Arm, nur Bein oder kleinere Bewegungen.",
+      "easyVariant": "Nur Arm oder nur Bein bewegen und Bewegungsweite klein halten.",
+      "hardVariant": "Arm und Bein gemeinsam ausstrecken und Haltezeit verlängern.",
+      "contraindications": [
+        "Akute Hand-, Knie- oder Rückenbeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "5–10 pro Seite"
+      },
+      "substitutions": [
+        "glute-bridge"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Rücken",
+        "Bauch & Rumpf"
+      ],
+      "secondaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "compound": true,
+      "movementPattern": "core",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Gehe in den Vierfüßlerstand mit Händen unter Schultern und Knien unter Hüften.",
+        "steps": [
+          "Vierfüßlerstand einnehmen.",
+          "Gegenüberliegenden Arm und Bein ausstrecken.",
+          "Becken ruhig halten.",
+          "Kontrolliert wechseln."
+        ],
+        "technique": "Strecke langsam einen Arm und das gegenüberliegende Bein, ohne das Becken zu verdrehen. Setze beide zurück und wechsle die Seite.",
+        "safety": "Bei Unsicherheit zunächst nur einen Arm bewegen."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true
+    },
+    {
+      "id": "rueckwaertsausfallschritt",
+      "name": "Rückwärtsausfallschritt / Split Squat",
+      "category": "Kraft",
+      "duration": 6,
+      "equipment": [
+        "Kein Gerät",
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "balance",
+        "back"
+      ],
+      "jointImpact": "mittel",
+      "bodyRegions": [
+        "Beine",
+        "Gesäß",
+        "Rumpf"
+      ],
+      "image": "wall",
+      "description": "Einbeinige Kraftübung mit Stützoption.",
+      "steps": [
+        "Stabile Schrittstellung einnehmen.",
+        "Hinteres Knie kontrolliert absenken.",
+        "Über den Vorderfuß aufrichten.",
+        "Seite wechseln."
+      ],
+      "variants": "Gewichtsverlagerung oder Unterstützung am Stuhl.",
+      "easyVariant": "Nur Gewicht verlagern oder am Stuhl abstützen.",
+      "hardVariant": "Bewegungsweite erhöhen oder langsamer ausführen.",
+      "contraindications": [
+        "Akute Knie- oder Hüftbeschwerden",
+        "Unsicherheit beim Einbeinstand"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12 pro Seite"
+      },
+      "substitutions": [
+        "wand-squats",
+        "sit-to-stand"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": true,
+      "movementPattern": "lunge",
+      "impactLevel": "moderate",
+      "balanceDemand": "high",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Stabile Schrittstellung einnehmen.",
+          "Hinteres Knie kontrolliert absenken.",
+          "Über den Vorderfuß aufrichten.",
+          "Seite wechseln."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "sit-to-stand",
+      "name": "Sit-to-Stand",
+      "category": "Kraft",
+      "duration": 5,
+      "equipment": [
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "balance",
+        "back"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Beine",
+        "Gesäß"
+      ],
+      "image": "seated",
+      "description": "Aufstehen und Hinsetzen als Alltagsbewegung.",
+      "steps": [
+        "Stabiler Stuhl vor einer Wand.",
+        "Füße etwa hüftbreit aufstellen.",
+        "Kontrolliert aufstehen.",
+        "Langsam und ohne Fallen hinsetzen."
+      ],
+      "variants": "Armlehnen nutzen oder nicht vollständig hinsetzen.",
+      "easyVariant": "Armlehnen oder eine erhöhte Sitzfläche nutzen.",
+      "hardVariant": "Armstütze reduzieren oder langsamer kontrollieren.",
+      "contraindications": [
+        "Akute Knie- oder Hüftbeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "5–10"
+      },
+      "substitutions": [
+        "wand-squats"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "compound": true,
+      "movementPattern": "squat",
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Stabiler Stuhl vor einer Wand.",
+          "Füße etwa hüftbreit aufstellen.",
+          "Kontrolliert aufstehen.",
+          "Langsam und ohne Fallen hinsetzen."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "calf-raises",
+      "name": "Calf Raises (Wadenheben)",
+      "category": "Kraft",
+      "duration": 3,
+      "equipment": [
+        "Wand",
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "balance",
+        "joint",
+        "back"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Unterschenkel"
+      ],
+      "image": "wall",
+      "description": "Wadenkräftigung mit möglicher Unterstützung.",
+      "steps": [
+        "Aufrecht und stabil stehen.",
+        "Über die Zehen abheben.",
+        "Oben kurz halten.",
+        "Kontrolliert absenken."
+      ],
+      "variants": "Sitzend oder mit einer Stütze.",
+      "easyVariant": "Im Sitzen oder mit Wand-/Stuhlstütze ausführen.",
+      "hardVariant": "Haltezeit oben verlängern oder mehr Wiederholungen machen.",
+      "contraindications": [
+        "Akute Sprunggelenk- oder Achillessehnenbeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12"
+      },
+      "substitutions": [
+        "sit-to-stand"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "calf",
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Aufrecht und stabil stehen.",
+          "Über die Zehen abheben.",
+          "Oben kurz halten.",
+          "Kontrolliert absenken."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "tot-blatt",
+      "name": "Totes Blatt / Reverse Snow Angel",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Matte"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel"
+      ],
+      "limitations": [
+        "back",
+        "joint"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Oberer Rücken",
+        "Schultern",
+        "Rumpf"
+      ],
+      "image": "floor",
+      "description": "Kontrolliertes Armheben in Bauchlage.",
+      "steps": [
+        "Bauchlage einnehmen.",
+        "Arme seitlich oder nah am Körper halten.",
+        "Arme kontrolliert nach hinten oben führen.",
+        "Langsam absenken."
+      ],
+      "variants": "Nur kleine Bewegungen oder Arme am Boden halten.",
+      "easyVariant": "Arme nur leicht anheben und Bewegungsweite klein halten.",
+      "hardVariant": "Armbewegung größer und Haltezeit länger machen.",
+      "contraindications": [
+        "Akute Rücken- oder Schulterschmerzen"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12"
+      },
+      "substitutions": [
+        "superman"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Rücken",
+        "Schultern & Arme"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "back",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Bauchlage einnehmen.",
+          "Arme seitlich oder nah am Körper halten.",
+          "Arme kontrolliert nach hinten oben führen.",
+          "Langsam absenken."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false
+    },
+    {
+      "id": "bird-dog-standing",
+      "name": "Bird Dog / Rumpf-Kippübung",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Matte",
+        "Kein Gerät"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel"
+      ],
+      "limitations": [
+        "back",
+        "balance",
+        "joint"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Rumpf",
+        "Rücken",
+        "Gesäß"
+      ],
+      "image": "floor",
+      "description": "Rumpfstabilisierung in kleiner Variante.",
+      "steps": [
+        "Stabile Vierfüßlerposition oder stehende Variante wählen.",
+        "Gegenüberliegende Extremitäten anheben.",
+        "Rumpf ruhig halten.",
+        "Kontrolliert wechseln."
+      ],
+      "variants": "Nur Arm oder nur Bein bewegen.",
+      "easyVariant": "Nur eine Extremität bewegen und Bewegungsweite reduzieren.",
+      "hardVariant": "Gegenüberliegende Extremitäten gemeinsam bewegen und halten.",
+      "contraindications": [
+        "Akute Rücken-, Schulter- oder Kniebeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "6–10 pro Seite"
+      },
+      "substitutions": [
+        "bird-dog"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Rücken",
+        "Bauch & Rumpf"
+      ],
+      "secondaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "compound": true,
+      "movementPattern": "core",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Stabile Vierfüßlerposition oder stehende Variante wählen.",
+          "Gegenüberliegende Extremitäten anheben.",
+          "Rumpf ruhig halten.",
+          "Kontrolliert wechseln."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true
+    },
+    {
+      "id": "kniehebungen",
+      "name": "Kniehebungen im Stehen",
+      "category": "Ausdauer",
+      "duration": 6,
+      "equipment": [
+        "Kein Gerät",
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "balance",
+        "joint",
+        "back"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Hüftbeuger",
+        "Rumpf",
+        "Beine"
+      ],
+      "image": "dance",
+      "description": "Moderate Kniehebung für Ausdauer und Rumpf.",
+      "steps": [
+        "Aufrecht und stabil stehen.",
+        "Abwechselnd ein Knie anheben.",
+        "Arme locker mitführen.",
+        "Tempo moderat halten."
+      ],
+      "variants": "Im Sitzen oder mit kleiner Amplitude.",
+      "easyVariant": "Im Sitzen oder mit kleiner Kniehöhe und Stuhlstütze ausführen.",
+      "hardVariant": "Tempo oder aktive Zeit erhöhen.",
+      "contraindications": [
+        "Akute Hüft- oder Kniebeschwerden"
+      ],
+      "dose": {
+        "sets": 2,
+        "time": "30–60 Sekunden"
+      },
+      "substitutions": [
+        "step-touch"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Ausdauer"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "Ausdauer",
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Aufrecht und stabil stehen.",
+          "Abwechselnd ein Knie anheben.",
+          "Arme locker mitführen.",
+          "Tempo moderat halten."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "step-touch",
+      "name": "Step-Touch",
+      "category": "Ausdauer",
+      "duration": 6,
+      "equipment": [
+        "Kein Gerät",
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "balance"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Beine",
+        "Herz-Kreislauf-System"
+      ],
+      "image": "dance",
+      "description": "Seitliches Abtreten als Low-Impact-Ausdauer.",
+      "steps": [
+        "Stabil stehen oder Stuhl nutzen.",
+        "Seitlich einen Fuß absetzen.",
+        "Den anderen dazuziehen.",
+        "Richtung wechseln und Arme mitführen."
+      ],
+      "variants": "Sitzend seitlich tippen.",
+      "easyVariant": "Sitzend seitlich tippen oder langsamer stehen.",
+      "hardVariant": "Tempo und Armbewegung erhöhen.",
+      "contraindications": [
+        "Akute Sprunggelenk- oder Kniebeschwerden"
+      ],
+      "dose": {
+        "sets": 3,
+        "time": "30–60 Sekunden"
+      },
+      "substitutions": [
+        "kniehebungen"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Ausdauer"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "Ausdauer",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Stabil stehen oder Stuhl nutzen.",
+          "Seitlich einen Fuß absetzen.",
+          "Den anderen dazuziehen.",
+          "Richtung wechseln und Arme mitführen."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "low-impact-hampelmaenner",
+      "name": "Hampelmänner / Low-Impact-Variante",
+      "category": "Ausdauer",
+      "duration": 5,
+      "equipment": [
+        "Kein Gerät"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "balance",
+        "back"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Beine",
+        "Schultern",
+        "Herz-Kreislauf-System"
+      ],
+      "image": "dance",
+      "description": "Rhythmische Ganzkörperbewegung mit Low-Impact-Option.",
+      "steps": [
+        "Grundposition einnehmen.",
+        "Arme und Beine synchron öffnen.",
+        "Zurückführen.",
+        "Low-Impact mit Fersenabsetzen."
+      ],
+      "variants": "Nur Fersen seitlich absetzen.",
+      "easyVariant": "Nur die Fersen seitlich absetzen und Arme klein bewegen.",
+      "hardVariant": "Tempo erhöhen oder Arme und Beine vollständig öffnen.",
+      "contraindications": [
+        "Akute Knie-, Sprunggelenk- oder Schulterbeschwerden"
+      ],
+      "dose": {
+        "sets": 3,
+        "time": "30–60 Sekunden"
+      },
+      "substitutions": [
+        "step-touch"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Ausdauer"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "Ausdauer",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Grundposition einnehmen.",
+          "Arme und Beine synchron öffnen.",
+          "Zurückführen.",
+          "Low-Impact mit Fersenabsetzen."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "shadow-boxing",
+      "name": "Shadow Boxing",
+      "category": "Ausdauer",
+      "duration": 6,
+      "equipment": [
+        "Kein Gerät"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "back",
+        "balance"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Schultern",
+        "Arme",
+        "Rumpf",
+        "Beine"
+      ],
+      "image": "dance",
+      "description": "Kontrolliertes Boxen mit leichter Fußarbeit.",
+      "steps": [
+        "Locker in Boxposition stehen.",
+        "Gerade Schläge kontrolliert führen.",
+        "Rumpf mitdrehen.",
+        "Tempo und Reichweite begrenzen."
+      ],
+      "variants": "Sitzend oder nur Armbewegungen.",
+      "easyVariant": "Auf einem stabilen Stuhl sitzend nur die Arme kontrolliert vorführen; keine schnellen Rumpfdrehungen.",
+      "hardVariant": "Tempo und Fußarbeit kontrolliert erhöhen.",
+      "contraindications": [
+        "Akute Schulter- oder Handgelenkbeschwerden"
+      ],
+      "dose": {
+        "sets": 3,
+        "time": "30–45 Sekunden"
+      },
+      "substitutions": [
+        "step-touch"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Ausdauer"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "Ausdauer",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "sitting",
+        "standing"
+      ],
+      "detailedDescription": {
+        "start": "Nimm eine stabile Position ein; bei eingeschränkter Stehfähigkeit kann die Übung auf einem festen Stuhl erfolgen.",
+        "steps": [
+          "Locker in Boxposition stehen.",
+          "Gerade Schläge kontrolliert führen.",
+          "Rumpf mitdrehen.",
+          "Tempo und Reichweite begrenzen."
+        ],
+        "technique": "Führe abwechselnd lockere Fauststöße nach vorne aus, ohne die Ellenbogen vollständig durchzudrücken. Atme gleichmäßig und halte die Schultern entspannt.",
+        "safety": "Bei Gleichgewichtsproblemen nur die Sitzvariante nutzen. Stuhl muss stabil stehen."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false
+    },
+    {
+      "id": "burpees",
+      "name": "Burpees (modifiziert)",
+      "category": "Kraft-Ausdauer",
+      "duration": 5,
+      "equipment": [
+        "Matte",
+        "Wand"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "back",
+        "balance"
+      ],
+      "jointImpact": "hoch",
+      "bodyRegions": [
+        "Ganzkörper",
+        "Herz-Kreislauf-System"
+      ],
+      "image": "floor",
+      "description": "Ganzkörperübung ohne oder mit Sprung.",
+      "steps": [
+        "Aufrecht starten.",
+        "Kontrolliert in Stützposition gehen.",
+        "Optional Kniebeuge zurück.",
+        "Ohne Sprung oder mit Sprung aufrichten."
+      ],
+      "variants": "An Wand oder Stuhl; kein Sprung.",
+      "easyVariant": "An der Wand oder mit Stuhlstütze ausführen und ohne Sprung aufrichten.",
+      "hardVariant": "Tempo erhöhen oder einen kleinen kontrollierten Sprung ergänzen.",
+      "contraindications": [
+        "Akute Gelenkbeschwerden",
+        "Herz-Kreislauf-Einschränkungen ohne ärztliche Freigabe"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "5–10"
+      },
+      "substitutions": [
+        "step-touch",
+        "liegestuetze"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Ausdauer",
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": true,
+      "movementPattern": "Kraft-Ausdauer",
+      "impactLevel": "high",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Aufrecht starten.",
+          "Kontrolliert in Stützposition gehen.",
+          "Optional Kniebeuge zurück.",
+          "Ohne Sprung oder mit Sprung aufrichten."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "mountain-climbers",
+      "name": "Mountain Climbers langsam",
+      "category": "Kraft-Ausdauer",
+      "duration": 5,
+      "equipment": [
+        "Matte"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "back",
+        "balance"
+      ],
+      "jointImpact": "mittel",
+      "bodyRegions": [
+        "Rumpf",
+        "Schultern",
+        "Hüftbeuger"
+      ],
+      "image": "floor",
+      "description": "Langsame Wechselbewegung in Stützposition.",
+      "steps": [
+        "Unterarm- oder Handstütz einnehmen.",
+        "Ein Knie kontrolliert zur Brust ziehen.",
+        "Zurückwechseln.",
+        "Langsames Tempo halten."
+      ],
+      "variants": "Höherer Unterarm oder an Wand.",
+      "easyVariant": "An einer Wand oder mit höherer Unterlage langsame Kniewechsel ausführen.",
+      "hardVariant": "Tempo oder aktive Zeit erhöhen.",
+      "contraindications": [
+        "Akute Handgelenk-, Schulter- oder Rückenbeschwerden"
+      ],
+      "dose": {
+        "sets": 3,
+        "time": "20–30 Sekunden"
+      },
+      "substitutions": [
+        "bird-dog",
+        "step-touch"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Ausdauer",
+        "Bauch & Rumpf"
+      ],
+      "secondaryMuscles": [],
+      "compound": true,
+      "movementPattern": "Kraft-Ausdauer",
+      "impactLevel": "moderate",
+      "balanceDemand": "low",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Unterarm- oder Handstütz einnehmen.",
+          "Ein Knie kontrolliert zur Brust ziehen.",
+          "Zurückwechseln.",
+          "Langsames Tempo halten."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true
+    },
+    {
+      "id": "skater-hop",
+      "name": "Skater-Hop",
+      "category": "Kraft-Ausdauer",
+      "duration": 5,
+      "equipment": [
+        "Kein Gerät"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "balance",
+        "back"
+      ],
+      "jointImpact": "hoch",
+      "bodyRegions": [
+        "Beine",
+        "Gesäß",
+        "Hüftabduktoren"
+      ],
+      "image": "dance",
+      "description": "Seitliche Sprung- oder Low-Impact-Verlagerung.",
+      "steps": [
+        "Seitlich Gewichtsverlagerung einnehmen.",
+        "Mit Sprung oder Low-Impact auf andere Seite wechseln.",
+        "Hüfte stabil halten.",
+        "Rumpf leicht anspannen."
+      ],
+      "variants": "Ohne Sprung seitlich absetzen.",
+      "easyVariant": "Ohne Sprung seitlich absetzen und Gewicht verlagern.",
+      "hardVariant": "Mit kleinem kontrollierten Sprung seitlich wechseln.",
+      "contraindications": [
+        "Akute Knie-, Sprunggelenk- oder Hüftbeschwerden"
+      ],
+      "dose": {
+        "sets": 3,
+        "time": "20–30 Sekunden"
+      },
+      "substitutions": [
+        "step-touch"
+      ],
+      "source": "trainingsuebungen.md",
+      "primaryMuscles": [
+        "Ausdauer",
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "Kraft-Ausdauer",
+      "impactLevel": "high",
+      "balanceDemand": "high",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Seitlich Gewichtsverlagerung einnehmen.",
+          "Mit Sprung oder Low-Impact auf andere Seite wechseln.",
+          "Hüfte stabil halten.",
+          "Rumpf leicht anspannen."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "cat-cow",
+      "name": "Cat-Cow (Katze-Kuh)",
+      "category": "Mobility",
+      "duration": 3,
+      "equipment": [
+        "Kein Gerät"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "back",
+        "joint"
+      ],
+      "bodyRegions": [
+        "Wirbelsäule",
+        "Rumpf"
+      ],
+      "image": "floor",
+      "description": "Sanfte Mobilisation der Wirbelsäule im Vierfüßlerstand.",
+      "steps": [
+        "Hände unter den Schultern und Knie unter den Hüften platzieren.",
+        "Den Rücken langsam nach oben runden.",
+        "Kontrolliert in eine sanfte Gegenbewegung wechseln.",
+        "Nur im angenehmen Bewegungsbereich bewegen."
+      ],
+      "easyVariant": "Im Sitzen den Rücken sanft runden und wieder aufrichten.",
+      "hardVariant": "Bewegungen noch langsamer und kontrollierter ausführen.",
+      "contraindications": [
+        "Akute Rückenbeschwerden",
+        "Schmerzen beim Abstützen"
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "5–8"
+      },
+      "substitutions": [
+        "rumpfrotation-sitzend"
+      ],
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "primaryMuscles": [
+        "Mobilität"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "mobility",
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "source": "Ergänzung für Familien-Trainingsplan",
+      "jointImpact": "gering",
+      "positions": [
+        "lying"
+      ],
+      "detailedDescription": {
+        "start": "Beginne im Vierfüßlerstand auf einer rutschfesten Unterlage, Hände unter den Schultern.",
+        "steps": [
+          "Hände unter den Schultern und Knie unter den Hüften platzieren.",
+          "Den Rücken langsam nach oben runden.",
+          "Kontrolliert in eine sanfte Gegenbewegung wechseln.",
+          "Nur im angenehmen Bewegungsbereich bewegen."
+        ],
+        "technique": "Runde beim Ausatmen den Rücken sanft und lasse ihn beim Einatmen in eine bequeme Gegenbewegung kommen. Bewege dich langsam und ohne Druck.",
+        "safety": "Nur im angenehmen Bewegungsumfang; bei Beschwerden stoppen."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false
+    },
+    {
+      "id": "seitliches-beinheben",
+      "name": "Seitliches Beinheben",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Stuhl",
+        "Wand"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "joint",
+        "balance"
+      ],
+      "bodyRegions": [
+        "Hüftabduktoren",
+        "Gesäß",
+        "Beine"
+      ],
+      "image": "wall",
+      "description": "Seitliche Hüftkräftigung mit stabiler Stütze.",
+      "steps": [
+        "Neben einer stabilen Stütze aufrecht stehen.",
+        "Ein Bein langsam seitlich anheben, ohne den Oberkörper zu neigen.",
+        "Langsam zurückführen.",
+        "Seite wechseln."
+      ],
+      "easyVariant": "Bein nur wenige Zentimeter anheben und sicher abstützen.",
+      "hardVariant": "Langsamer absenken oder kurz halten.",
+      "contraindications": [
+        "Akute Hüftschmerzen",
+        "Unsicherer Stand ohne Hilfe"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12 pro Seite"
+      },
+      "substitutions": [
+        "glute-bridge"
+      ],
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "hip-accessory",
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "source": "Ergänzung für Familien-Trainingsplan",
+      "jointImpact": "gering",
+      "positions": [
+        "lying"
+      ],
+      "detailedDescription": {
+        "start": "Lege dich bequem auf die Seite, stabilisiere den Oberkörper und halte das obere Bein möglichst lang.",
+        "steps": [
+          "Neben einer stabilen Stütze aufrecht stehen.",
+          "Ein Bein langsam seitlich anheben, ohne den Oberkörper zu neigen.",
+          "Langsam zurückführen.",
+          "Seite wechseln."
+        ],
+        "technique": "Hebe das obere Bein langsam ein kleines Stück, ohne das Becken nach hinten zu kippen, und senke es kontrolliert.",
+        "safety": "Bei Nervenschäden oder Bewegungseinschränkungen des betroffenen Beins nur nach Freigabe."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true
+    },
+    {
+      "id": "dead-bug",
+      "name": "Dead Bug",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Kein Gerät"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "back"
+      ],
+      "bodyRegions": [
+        "Bauch",
+        "Rumpf",
+        "Hüftbeuger"
+      ],
+      "image": "floor",
+      "description": "Kontrollierte Rumpfstabilisation in Rückenlage.",
+      "steps": [
+        "Auf den Rücken legen, Knie anwinkeln.",
+        "Bauch sanft anspannen.",
+        "Einen Arm oder ein Bein langsam ausstrecken.",
+        "Zurückkehren und Seite wechseln."
+      ],
+      "easyVariant": "Füße am Boden lassen und nur die Arme bewegen.",
+      "hardVariant": "Gegenüberliegenden Arm und Bein gleichzeitig bewegen.",
+      "contraindications": [
+        "Akute Rückenschmerzen in Rückenlage"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "6–10 pro Seite"
+      },
+      "substitutions": [
+        "bird-dog"
+      ],
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "primaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "core",
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "source": "Ergänzung für Familien-Trainingsplan",
+      "jointImpact": "gering",
+      "positions": [
+        "lying"
+      ],
+      "detailedDescription": {
+        "start": "Lege dich auf den Rücken, stabilisiere den Rumpf und stelle die Füße zunächst auf.",
+        "steps": [
+          "Auf den Rücken legen, Knie anwinkeln.",
+          "Bauch sanft anspannen.",
+          "Einen Arm oder ein Bein langsam ausstrecken.",
+          "Zurückkehren und Seite wechseln."
+        ],
+        "technique": "Bewege langsam einen Arm oder ein Bein, während der Rücken ruhig bleibt; kehre zurück und wechsle. Atme weiter.",
+        "safety": "Zuerst nur die Arme bewegen, falls die Beinbewegung nicht sicher möglich ist."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true
+    },
+    {
+      "id": "hip-hinge",
+      "name": "Hüftbeuge im Stand (Hip Hinge)",
+      "category": "Kraft",
+      "duration": 4,
+      "equipment": [
+        "Kein Gerät",
+        "Stuhl"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "back",
+        "balance"
+      ],
+      "bodyRegions": [
+        "Gesäß",
+        "Hintere Oberschenkel",
+        "Rumpf"
+      ],
+      "image": "wall",
+      "description": "Kontrollierte Hüftbeuge ohne Zusatzgewicht, kein schweres Kreuzheben.",
+      "steps": [
+        "Hüftbreit stehen, Knie leicht beugen.",
+        "Hüfte nach hinten schieben, Rücken lang halten.",
+        "Nur so weit vorbeugen, wie die Haltung stabil bleibt.",
+        "Über Hüfte und Beine wieder aufrichten."
+      ],
+      "easyVariant": "Kleine Bewegung mit stabiler Stütze.",
+      "hardVariant": "Langsame Abwärtsphase und kurze Pause.",
+      "contraindications": [
+        "Akute Rückenschmerzen",
+        "Schwindel beim Vorbeugen"
+      ],
+      "dose": {
+        "sets": 2,
+        "reps": "8–12"
+      },
+      "substitutions": [
+        "sit-to-stand"
+      ],
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [
+        "Bauch & Rumpf"
+      ],
+      "compound": true,
+      "movementPattern": "hinge",
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "source": "Ergänzung für Familien-Trainingsplan",
+      "jointImpact": "gering",
+      "detailedDescription": {
+        "start": "Stelle dich stabil hin und halte die Knie leicht gebeugt.",
+        "steps": [
+          "Hüftbreit stehen, Knie leicht beugen.",
+          "Hüfte nach hinten schieben, Rücken lang halten.",
+          "Nur so weit vorbeugen, wie die Haltung stabil bleibt.",
+          "Über Hüfte und Beine wieder aufrichten."
+        ],
+        "technique": "Schiebe das Gesäß nach hinten, während der Oberkörper aus der Hüfte nach vorn neigt. Richte dich kontrolliert wieder auf.",
+        "safety": "Nicht geeignet, wenn sicheres Stehen oder Beinbelastung nicht möglich ist."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "gewicht-verlagern",
+      "name": "Gewichtsverlagerung mit Stütze",
+      "category": "Gleichgewicht",
+      "duration": 3,
+      "equipment": [
+        "Stuhl",
+        "Wand"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "balance"
+      ],
+      "bodyRegions": [
+        "Beine",
+        "Rumpf",
+        "Gleichgewicht"
+      ],
+      "image": "wall",
+      "description": "Langsame Gewichtsverlagerung an einer sicheren Stütze.",
+      "steps": [
+        "Neben einer stabilen Fläche stehen.",
+        "Gewicht langsam auf einen Fuß verlagern.",
+        "Beide Füße zunächst am Boden lassen.",
+        "Zur anderen Seite wechseln."
+      ],
+      "easyVariant": "Im Sitzen seitlich Gewicht verlagern.",
+      "hardVariant": "Stütze bei sicherem Stand nur leicht berühren.",
+      "contraindications": [
+        "Akuter Schwindel",
+        "Deutliche Sturzgefahr ohne Hilfe"
+      ],
+      "dose": {
+        "sets": 2,
+        "time": "20–30 Sekunden"
+      },
+      "substitutions": [],
+      "impactLevel": "low",
+      "balanceDemand": "moderate",
+      "primaryMuscles": [
+        "Gleichgewicht"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "balance",
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "source": "Ergänzung für Familien-Trainingsplan",
+      "jointImpact": "gering",
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Neben einer stabilen Fläche stehen.",
+          "Gewicht langsam auf einen Fuß verlagern.",
+          "Beide Füße zunächst am Boden lassen.",
+          "Zur anderen Seite wechseln."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "positions": [
+        "standing"
+      ]
+    },
+    {
+      "id": "rumpfrotation-sitzend",
+      "name": "Sanfte Rumpfrotation im Sitzen",
+      "category": "Mobility",
+      "duration": 3,
+      "equipment": [
+        "Stuhl"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "back"
+      ],
+      "bodyRegions": [
+        "Rücken",
+        "Rumpf"
+      ],
+      "image": "seated",
+      "description": "Langsame Rumpfdrehung im Sitzen.",
+      "steps": [
+        "Aufrecht auf einem stabilen Stuhl sitzen.",
+        "Oberkörper langsam leicht zur Seite drehen.",
+        "Zur Mitte zurückkehren.",
+        "Andere Seite wiederholen."
+      ],
+      "easyVariant": "Sehr kleine Drehbewegung.",
+      "hardVariant": "Bewegung etwas länger kontrolliert halten, ohne Druck.",
+      "contraindications": [
+        "Akute Rückenbeschwerden",
+        "Schwindel bei Drehbewegungen"
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "5–8 pro Seite"
+      },
+      "substitutions": [
+        "cat-cow"
+      ],
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "primaryMuscles": [
+        "Mobilität"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "mobility",
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "source": "Ergänzung für Familien-Trainingsplan",
+      "jointImpact": "gering",
+      "positions": [
+        "sitting"
+      ],
+      "detailedDescription": {
+        "start": "Wähle eine stabile, bequeme Ausgangsposition und halte benötigte Hilfsmittel bereit.",
+        "steps": [
+          "Aufrecht auf einem stabilen Stuhl sitzen.",
+          "Oberkörper langsam leicht zur Seite drehen.",
+          "Zur Mitte zurückkehren.",
+          "Andere Seite wiederholen."
+        ],
+        "technique": "Führe die Bewegung langsam, gleichmäßig und mit kontrolliertem Bewegungsumfang aus. Atme während der Belastung ruhig weiter.",
+        "safety": "Bei Schmerzen, Schwindel oder Unsicherheit die Übung beenden."
+      },
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false
+    },
+    {
+      "id": "schulterblatt-retraktion-sitzend",
+      "name": "Schulterblätter zusammenziehen im Sitzen",
+      "category": "Kraft",
+      "duration": 3,
+      "equipment": [
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Rücken"
+      ],
+      "image": "seated",
+      "description": "Aufrecht auf einem stabilen Stuhl sitzen, die Füße bequem abstellen.",
+      "steps": [
+        "Arme locker neben dem Körper halten.",
+        "Schulterblätter sanft nach hinten und leicht unten bewegen.",
+        "Kurz halten, ohne die Schultern hochzuziehen.",
+        "Langsam lösen und wiederholen."
+      ],
+      "easyVariant": "Nur sehr kleine Bewegungen.",
+      "hardVariant": "Etwas länger halten, ohne stärker zu pressen.",
+      "contraindications": [
+        "Bei Schulter- oder Nackenschmerzen abbrechen."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Rücken"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "pull",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "sitting"
+      ],
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false,
+      "detailedDescription": {
+        "start": "Aufrecht auf einem stabilen Stuhl sitzen, die Füße bequem abstellen.",
+        "steps": [
+          "Arme locker neben dem Körper halten.",
+          "Schulterblätter sanft nach hinten und leicht unten bewegen.",
+          "Kurz halten, ohne die Schultern hochzuziehen.",
+          "Langsam lösen und wiederholen."
+        ],
+        "technique": "Den Nacken lang lassen und gleichmäßig weiteratmen.",
+        "safety": "Bei Schulter- oder Nackenschmerzen abbrechen."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    },
+    {
+      "id": "handtuchrudern-isometrisch",
+      "name": "Isometrisches Handtuchrudern",
+      "category": "Kraft",
+      "duration": 3,
+      "equipment": [
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Rücken",
+        "Schultern & Arme"
+      ],
+      "image": "seated",
+      "description": "Aufrecht auf einem festen Stuhl sitzen und ein Handtuch mit beiden Händen vor dem Oberkörper greifen.",
+      "steps": [
+        "Das Handtuch mit beiden Händen waagerecht und ohne Ruck leicht auseinanderziehen.",
+        "Die Ellenbogen dabei langsam nach hinten führen, als würdest du rudern.",
+        "Die Spannung kurz halten, ohne die Luft anzuhalten.",
+        "Langsam lösen."
+      ],
+      "easyVariant": "Sehr geringe Spannung und kurze Haltezeit.",
+      "hardVariant": "Haltezeit behutsam erhöhen.",
+      "contraindications": [
+        "Bei Schulterproblemen nur nach fachlicher Rücksprache."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Rücken",
+        "Schultern & Arme"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "pull",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "sitting"
+      ],
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false,
+      "detailedDescription": {
+        "start": "Aufrecht auf einem festen Stuhl sitzen und ein Handtuch mit beiden Händen vor dem Oberkörper greifen.",
+        "steps": [
+          "Das Handtuch mit beiden Händen waagerecht und ohne Ruck leicht auseinanderziehen.",
+          "Die Ellenbogen dabei langsam nach hinten führen, als würdest du rudern.",
+          "Die Spannung kurz halten, ohne die Luft anzuhalten.",
+          "Langsam lösen."
+        ],
+        "technique": "Es wird nur gegen die eigene Handspannung gearbeitet, nicht gegen Möbel oder eine Tür.",
+        "safety": "Bei Schulterproblemen nur nach fachlicher Rücksprache."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    },
+    {
+      "id": "bws-rotation-vierfuessler",
+      "name": "Brustwirbelsäulenrotation im Vierfüßlerstand",
+      "category": "Mobility",
+      "duration": 3,
+      "equipment": [
+        "Matte"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "balance",
+        "standing"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Mobilität"
+      ],
+      "image": "floor",
+      "description": "Auf eine rutschfeste Matte in den Vierfüßlerstand kommen.",
+      "steps": [
+        "Eine Hand locker an den Hinterkopf legen.",
+        "Oberkörper langsam zur Seite öffnen und dem Ellenbogen mit dem Blick folgen.",
+        "Kontrolliert zur Mitte zurückkehren.",
+        "Seite wechseln."
+      ],
+      "easyVariant": "Nur minimal drehen.",
+      "hardVariant": "Bewegungsumfang leicht vergrößern, sofern beschwerdefrei.",
+      "contraindications": [
+        "Bei eingeschränkter Belastbarkeit von Knien oder Armen nicht automatisch geeignet."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Mobilität"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "mobility",
+      "impactLevel": "low",
+      "balanceDemand": "medium",
+      "positions": [
+        "allfours"
+      ],
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "detailedDescription": {
+        "start": "Auf eine rutschfeste Matte in den Vierfüßlerstand kommen.",
+        "steps": [
+          "Eine Hand locker an den Hinterkopf legen.",
+          "Oberkörper langsam zur Seite öffnen und dem Ellenbogen mit dem Blick folgen.",
+          "Kontrolliert zur Mitte zurückkehren.",
+          "Seite wechseln."
+        ],
+        "technique": "Becken möglichst ruhig halten; nicht in die Drehung drücken.",
+        "safety": "Bei eingeschränkter Belastbarkeit von Knien oder Armen nicht automatisch geeignet."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    },
+    {
+      "id": "wall-angels",
+      "name": "Wall Angels",
+      "category": "Mobility",
+      "duration": 3,
+      "equipment": [
+        "Wand"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [
+        "balance",
+        "standing"
+      ],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Mobilität"
+      ],
+      "image": "floor",
+      "description": "Mit dem Rücken an eine Wand stellen, Füße stabil positionieren.",
+      "steps": [
+        "Arme seitlich anheben, soweit angenehm.",
+        "Unterarme kontrolliert nach oben und wieder nach unten bewegen.",
+        "Schultern entspannt halten."
+      ],
+      "easyVariant": "Nur die Arme vor dem Körper bewegen.",
+      "hardVariant": "Bewegung langsamer und kontrollierter ausführen.",
+      "contraindications": [
+        "Erfordert sicheres Stehen; bei Gleichgewichtsproblemen nicht ohne geeignete Anpassung."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Mobilität"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "mobility",
+      "impactLevel": "low",
+      "balanceDemand": "medium",
+      "positions": [
+        "standing"
+      ],
+      "requiresStanding": true,
+      "requiresLegWeightBearing": true,
+      "requiresLegMovement": false,
+      "requiresProfessionalClearanceForLegImpairment": false,
+      "detailedDescription": {
+        "start": "Mit dem Rücken an eine Wand stellen, Füße stabil positionieren.",
+        "steps": [
+          "Arme seitlich anheben, soweit angenehm.",
+          "Unterarme kontrolliert nach oben und wieder nach unten bewegen.",
+          "Schultern entspannt halten."
+        ],
+        "technique": "Nicht ins Hohlkreuz ausweichen; Wandkontakt nicht erzwingen.",
+        "safety": "Erfordert sicheres Stehen; bei Gleichgewichtsproblemen nicht ohne geeignete Anpassung."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    },
+    {
+      "id": "beinstrecken-sitzend",
+      "name": "Beinstrecken im Sitzen",
+      "category": "Kraft",
+      "duration": 3,
+      "equipment": [
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Beine & Gesäß"
+      ],
+      "image": "seated",
+      "description": "Aufrecht auf einem stabilen Stuhl sitzen und beide Füße abstellen.",
+      "steps": [
+        "Ein Knie langsam strecken, soweit möglich.",
+        "Kurz halten, ohne das Gelenk durchzudrücken.",
+        "Fuß kontrolliert zurückstellen.",
+        "Mit dem anderen Bein wiederholen, sofern erlaubt."
+      ],
+      "easyVariant": "Nur kleiner Bewegungsumfang.",
+      "hardVariant": "Bewegung langsamer ausführen.",
+      "contraindications": [
+        "Bei Nervenschaden oder eingeschränkter Beinsteuerung nur nach physiotherapeutischer Freigabe."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "knee-extension",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "sitting"
+      ],
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "detailedDescription": {
+        "start": "Aufrecht auf einem stabilen Stuhl sitzen und beide Füße abstellen.",
+        "steps": [
+          "Ein Knie langsam strecken, soweit möglich.",
+          "Kurz halten, ohne das Gelenk durchzudrücken.",
+          "Fuß kontrolliert zurückstellen.",
+          "Mit dem anderen Bein wiederholen, sofern erlaubt."
+        ],
+        "technique": "Oberkörper stabil halten; kein Schwung.",
+        "safety": "Bei Nervenschaden oder eingeschränkter Beinsteuerung nur nach physiotherapeutischer Freigabe."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    },
+    {
+      "id": "hueftabduktion-sitzend",
+      "name": "Hüftabduktion im Sitzen",
+      "category": "Kraft",
+      "duration": 3,
+      "equipment": [
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Beine & Gesäß"
+      ],
+      "image": "seated",
+      "description": "Aufrecht auf einem stabilen Stuhl sitzen, Füße bequem abstellen.",
+      "steps": [
+        "Ein Knie langsam wenige Zentimeter nach außen führen.",
+        "Becken und Oberkörper möglichst ruhig halten.",
+        "Knie kontrolliert zur Ausgangsposition zurückführen.",
+        "Seite wechseln, wenn möglich."
+      ],
+      "easyVariant": "Kleine Bewegung ohne Haltezeit.",
+      "hardVariant": "Etwas länger kontrolliert halten.",
+      "contraindications": [
+        "Bei Einschränkungen der Beinbewegung nur nach physiotherapeutischer Freigabe."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "hip-abduction",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "sitting"
+      ],
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "detailedDescription": {
+        "start": "Aufrecht auf einem stabilen Stuhl sitzen, Füße bequem abstellen.",
+        "steps": [
+          "Ein Knie langsam wenige Zentimeter nach außen führen.",
+          "Becken und Oberkörper möglichst ruhig halten.",
+          "Knie kontrolliert zur Ausgangsposition zurückführen.",
+          "Seite wechseln, wenn möglich."
+        ],
+        "technique": "Ohne Widerstand und ohne Schwung ausführen.",
+        "safety": "Bei Einschränkungen der Beinbewegung nur nach physiotherapeutischer Freigabe."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    },
+    {
+      "id": "fersenheben-sitzend",
+      "name": "Fersenheben im Sitzen",
+      "category": "Kraft",
+      "duration": 3,
+      "equipment": [
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Beine & Gesäß"
+      ],
+      "image": "seated",
+      "description": "Auf einem festen Stuhl sitzen und die Füße bequem auf den Boden stellen.",
+      "steps": [
+        "Fersen langsam anheben, während die Fußballen am Boden bleiben.",
+        "Kurz halten.",
+        "Fersen kontrolliert absenken."
+      ],
+      "easyVariant": "Nur minimal anheben.",
+      "hardVariant": "Langsamere Wiederholungen.",
+      "contraindications": [
+        "Auch im Sitzen kann Belastung über den Fuß entstehen: bei geringer Beinbelastbarkeit erst freigeben lassen."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Beine & Gesäß"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "calf",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "sitting"
+      ],
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "detailedDescription": {
+        "start": "Auf einem festen Stuhl sitzen und die Füße bequem auf den Boden stellen.",
+        "steps": [
+          "Fersen langsam anheben, während die Fußballen am Boden bleiben.",
+          "Kurz halten.",
+          "Fersen kontrolliert absenken."
+        ],
+        "technique": "Keinen starken Druck auf das betroffene Bein ausüben.",
+        "safety": "Auch im Sitzen kann Belastung über den Fuß entstehen: bei geringer Beinbelastbarkeit erst freigeben lassen."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    },
+    {
+      "id": "sprunggelenk-mobilisation-sitzend",
+      "name": "Sprunggelenkmobilisation im Sitzen",
+      "category": "Mobility",
+      "duration": 3,
+      "equipment": [
+        "Stuhl"
+      ],
+      "age": [
+        "18-39",
+        "40-59",
+        "60+"
+      ],
+      "levels": [
+        "leicht",
+        "mittel",
+        "hoch"
+      ],
+      "limitations": [],
+      "jointImpact": "gering",
+      "bodyRegions": [
+        "Mobilität"
+      ],
+      "image": "seated",
+      "description": "Auf einem stabilen Stuhl sitzen und das Bein bequem positionieren.",
+      "steps": [
+        "Fuß langsam in Richtung Schienbein und wieder weg bewegen, sofern möglich.",
+        "Bewegung klein und kontrolliert halten.",
+        "Nach einer kurzen Pause wiederholen."
+      ],
+      "easyVariant": "Nur kleine Bewegungen.",
+      "hardVariant": "Bewegungsumfang behutsam erhöhen.",
+      "contraindications": [
+        "Bei Nervenschaden oder fehlender aktiver Fußkontrolle vorher physiotherapeutisch abstimmen."
+      ],
+      "dose": {
+        "sets": 1,
+        "reps": "6–10 kontrollierte Wiederholungen"
+      },
+      "primaryMuscles": [
+        "Mobilität"
+      ],
+      "secondaryMuscles": [],
+      "compound": false,
+      "movementPattern": "mobility",
+      "impactLevel": "low",
+      "balanceDemand": "low",
+      "positions": [
+        "sitting"
+      ],
+      "requiresStanding": false,
+      "requiresLegWeightBearing": false,
+      "requiresLegMovement": true,
+      "requiresProfessionalClearanceForLegImpairment": true,
+      "detailedDescription": {
+        "start": "Auf einem stabilen Stuhl sitzen und das Bein bequem positionieren.",
+        "steps": [
+          "Fuß langsam in Richtung Schienbein und wieder weg bewegen, sofern möglich.",
+          "Bewegung klein und kontrolliert halten.",
+          "Nach einer kurzen Pause wiederholen."
+        ],
+        "technique": "Keine erzwungene Endposition.",
+        "safety": "Bei Nervenschaden oder fehlender aktiver Fußkontrolle vorher physiotherapeutisch abstimmen."
+      },
+      "source": "Eigene Ergänzung; fachliche Eignung individuell prüfen"
+    }
+  ],
+  "planRules": {
+    "defaultDuration": 20,
+    "durations": {
+      "short": {
+        "warmup": 3,
+        "work": 12,
+        "cooldown": 2
+      },
+      "medium": {
+        "warmup": 5,
+        "work": 20,
+        "cooldown": 3
+      },
+      "long": {
+        "warmup": 6,
+        "work": 30,
+        "cooldown": 4
+      }
+    },
+    "pauses": {
+      "easy": "60–90 Sekunden",
+      "medium": "45–60 Sekunden",
+      "high": "30–45 Sekunden"
+    },
+    "circuits": {
+      "easy": 1,
+      "mittel": 2,
+      "normal": 3,
+      "hoch": 3
+    },
+    "balance": [
+      "Beine",
+      "Gesäß",
+      "Brust",
+      "Trizeps",
+      "Schultern",
+      "Rumpf",
+      "Rücken"
+    ]
+  }
+}
