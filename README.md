@@ -2,11 +2,6 @@
 
 Ein lokales, deutschsprachiges Dashboard zum Erstellen und manuellen Anpassen von Trainingsplänen für unterschiedliche Voraussetzungen. Kein geführter Trainingsmodus.
 
-## Schnellstart
-
-1. ZIP entpacken, alle Dateien im gleichen Verzeichnis belassen.
-2. Lokalen Webserver starten, z. B. `python -m http.server 8000` im Projektordner.
-3. `http://localhost:8000` im Browser öffnen. Die JSON-Datei kann beim direkten Öffnen von `index.html` per `file://` blockiert werden.
 
 ## Dateien
 
@@ -33,6 +28,8 @@ Ein lokales, deutschsprachiges Dashboard zum Erstellen und manuellen Anpassen vo
 4. Für jede Übung Satzanzahl, Wiederholungen bzw. Zeit und Pausen aus Fitnesslevel/Intensität schätzen.
 5. Übungen nur innerhalb des verfügbaren Zeitbudgets auswählen. Manuelle Ergänzungen dürfen das Budget überschreiten, dann erscheint ein Warnhinweis.
 6. Alternativen variieren die Rangfolge geringfügig, ohne Eignungsfilter zu umgehen.
+
+Bei aktiven **Rückenbeschwerden** werden sanfte Mobilitätsübungen und kontrollierte Rumpfstabilisation in der Bewertung bevorzugt. Bauch- und Rumpfübungen werden dadurch nicht pauschal ausgeschlossen. Potenziell belastende Übungen erhalten keine pauschale Rückenfreigabe: hohe Belastung und weitere Einschränkungen werden weiterhin über die individuellen Übungsmetadaten und Filter geprüft. Mobilität, Rumpfstabilität und möglichst ausgewogene weitere Muskelgruppen werden kombiniert; die Priorisierung kann bei zu vielen Einschränkungen oder einem knappen Zeitbudget nicht alle Kategorien garantieren.
 
 **Grenzen:** Die Zeiten sind Modellschätzungen, keine Messwerte. Die Muskelgruppenanzeige berücksichtigt nur `primaryMuscles` und ist keine Aussage über ausreichenden Trainingsreiz. Die Zuordnung von Übungen zu Einschränkungen ist konservativ und nicht medizinisch validiert. Es gibt kein Freitextfeld, da der Algorithmus solche Angaben nicht auswertet. Sitzende Übungen können dennoch Beinbewegung oder Belastung erfordern. Die Pläne ersetzen keine fachliche Trainings- oder medizinische Beratung. Insbesondere bei Nervenschäden, eingeschränkter Beinbelastung oder Sturzgefahr müssen Übungen individuell freigegeben werden.
 
