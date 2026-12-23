@@ -10,3 +10,183 @@
 
 /* Einstellungen: klare, deutschsprachige Formularoberfläche */
 .settings-heading{margin-bottom:26px}.settings-heading h1{font-size:clamp(30px,4vw,43px);margin:8px 0}.settings-heading p{color:#b9afc8;max-width:720px;line-height:1.6}.settings-form{display:grid;gap:18px;max-width:1040px}.settings-panel{background:linear-gradient(145deg,#201a30,#181722);border:1px solid #42314f;border-radius:20px;padding:28px}.panel-title{display:flex;align-items:center;gap:15px;margin-bottom:23px}.panel-title h2{margin:0 0 5px;font-size:21px}.panel-title p{margin:0;color:#a99fbb;line-height:1.5}.step-badge{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:linear-gradient(120deg,#733bd1,#d34b9c);color:white;font-weight:850}.settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.field{display:flex;flex-direction:column;gap:9px;min-width:0}.field-label{font-size:14px;font-weight:750;color:#eae0f4}.field select,.field input{width:100%;min-height:48px;background:#282138;border:1px solid #564363;color:#f7f2ff;border-radius:11px;padding:12px}.field small,.field-note{font-size:13px;color:#afa3c0;line-height:1.5}.input-unit{display:flex;align-items:center;background:#282138;border:1px solid #564363;border-radius:11px;overflow:hidden}.input-unit input{border:0;background:transparent;flex:1;min-width:0}.input-unit span{padding:0 14px;color:#c9b7da}.tile-fieldset{margin:20px 0 0;border:0;padding:0;min-width:0}.tile-fieldset legend{font-weight:750;margin-bottom:12px;color:#eae0f4}.option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.option-tile{display:flex;align-items:center;gap:11px;padding:15px 16px;background:#292238;border:1px solid #4b3a5d;border-radius:12px;cursor:pointer;line-height:1.4;min-width:0}.option-tile:has(input:checked){background:#3c2554;border-color:#b96be9;box-shadow:inset 0 0 0 1px #b96be955}.option-tile input{width:18px;height:18px;flex:none;accent-color:#d55ab7}.option-tile span{overflow-wrap:anywhere}.field-note{margin:12px 0 0}.settings-actions{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:6px 2px 18px}.settings-actions span{color:#aaa0b9;font-size:13px}.settings-actions .primary{padding:15px 22px}@media(max-width:720px){.settings-panel{padding:20px}.settings-grid,.option-grid{grid-template-columns:1fr}.panel-title{align-items:flex-start}.settings-actions .primary{width:100%}}
+
+/* Mobile: Navigation, Inhalte und Listen für kleine Bildschirme neu strukturieren */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: hidden; }
+button, input, select, textarea { max-width: 100%; }
+button { min-height: 44px; }
+
+@media (max-width: 720px) {
+  .top {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+  .top nav {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .top nav .nav {
+    min-width: 0;
+    padding: 8px 4px;
+    font-size: 12px;
+  }
+  .container {
+    margin: 18px auto;
+    padding: 0 14px 48px;
+  }
+  .hero {
+    padding: 32px 22px;
+    border-radius: 18px;
+  }
+  .hero h1 {
+    font-size: 38px;
+  }
+  .hero p {
+    font-size: 15px;
+  }
+  .grid {
+    gap: 12px;
+  }
+  .card {
+    margin: 12px 0;
+  }
+  .heading {
+    align-items: flex-start;
+  }
+  .heading h1 {
+    line-height: 1.1;
+  }
+  .actions {
+    width: 100%;
+  }
+  .actions button {
+    flex: 1 1 145px;
+  }
+  .phase {
+    grid-template-columns: 1fr;
+  }
+  .planrow {
+    align-items: flex-start;
+  }
+  .toolbar {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .toolbar input,
+  .toolbar select {
+    width: 100%;
+  }
+  .settings-heading h1 {
+    font-size: 32px;
+  }
+  .settings-actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    margin: 0 -20px -20px;
+    padding: 14px 20px 20px;
+    background: #181722;
+  }
+  .settings-actions span {
+    width: 100%;
+  }
+
+  .tablewrap {
+    overflow: visible;
+    border: 0;
+  }
+  .tablewrap table,
+  .tablewrap tbody,
+  .tablewrap tr,
+  .tablewrap td {
+    display: block;
+    width: 100%;
+  }
+  .tablewrap table {
+    min-width: 0;
+  }
+  .tablewrap colgroup,
+  .tablewrap thead {
+    display: none;
+  }
+  .tablewrap tbody tr {
+    margin-bottom: 14px;
+    padding: 14px;
+    background: #1b1928;
+    border: 1px solid #40334f;
+    border-radius: 15px;
+  }
+  .tablewrap td {
+    padding: 12px 0;
+    border: 0;
+    border-bottom: 1px solid #342d43;
+  }
+  .tablewrap td:last-child {
+    border-bottom: 0;
+  }
+  .tablewrap td:nth-child(1)::before,
+  .tablewrap td:nth-child(2)::before,
+  .tablewrap td:nth-child(3)::before {
+    display: block;
+    margin-bottom: 8px;
+    color: #d98df0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .05em;
+  }
+  .tablewrap td:nth-child(1)::before { content: "Übung"; }
+  .tablewrap td:nth-child(2)::before { content: "Beschreibung & Varianten"; }
+  .tablewrap td:nth-child(3)::before { content: "Trainierte Bereiche"; }
+  .add-from-library {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .top nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+  .hero {
+    padding: 26px 18px;
+  }
+  .card,
+  .settings-panel {
+    border-radius: 15px;
+  }
+  .option-tile {
+    padding: 13px 12px;
+  }
+  .settings-actions {
+    margin-left: -14px;
+    margin-right: -14px;
+  }
+  .planrow {
+    gap: 10px;
+  }
+  .planrow button {
+    width: 100%;
+  }
+  .add {
+    align-items: stretch;
+  }
+  .add select,
+  .add button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
