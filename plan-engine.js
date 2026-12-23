@@ -7,7 +7,8 @@ window.PlanEngine=(()=>{
   if(e.equipment?.length&&!e.equipment.some(x=>x==='Kein Gerät'||s.equipment.includes(x)))r.push('Ausrüstung fehlt');
   if(s.fitness==='leicht'&&e.levels?.length&&!e.levels.includes('leicht'))r.push('Fitnesslevel');
   if(s.intensity==='leicht'&&['burpees','skater-hop'].includes(e.id))r.push('Hohe Intensität');
-  if(lim.some(x=>(e.limitations||[]).includes(x)))r.push('Angegebene Einschränkung');
+  if(lim.some(x=>x!=='back'&&(e.limitations||[]).includes(x)))r.push('Angegebene Einschränkung');
+  if(lim.includes('back')&&e.impactLevel==='high')r.push('Hohe Belastung bei Rückenbeschwerden');
   if(lim.includes('standing')){
    const pos=(e.positions||[]).map(x=>String(x).toLowerCase());
    if(e.requiresStanding||e.requiresLegWeightBearing||!pos.some(x=>['sitting','seated','lying','supine','prone'].includes(x)))r.push('Stehfähigkeit oder Beinbelastung erforderlich bzw. Position nicht eindeutig');
@@ -22,7 +23,16 @@ window.PlanEngine=(()=>{
  function generatePlan(items,input,variant=0){const s=normalize(input);const duration=Math.max(10,Number(s.duration)||20);const warmup=duration<20?3:5,cooldown=duration<20?2:3;const budget=Math.max(60,(duration-warmup-cooldown)*60);const mixed=s.goal==='Mischung';const pool=items.filter(e=>isSuitable(e,s)&&(mixed||e.category===s.goal||(s.goal==='Kraft'&&e.category==='Kraft-Ausdauer')));
   const chosen=[];let spent=0;const wanted=mixed?GROUPS:[];
   const patterns=mixed?['squat','hinge','push','pull','core']:[];
-  function score(e){const missing=wanted.filter(g=>!coverage(chosen).find(x=>x.name===g).covered);const gain=(e.primaryMuscles||[]).filter(g=>missing.includes(g)).length;const pattern=e.movementPattern||'other';const n=chosen.filter(x=>x.movementPattern===pattern).length;const patternBonus=patterns.includes(pattern)&&!n?9:0;const compound=e.compound?5:0;const overlap=n*22;const goalBonus=!mixed&&(e.category===s.goal)?12:0;const tie=((hash(e.id)+variant*17)%23)/25;return gain*12+patternBonus+compound+goalBonus-overlap+tie;}
+  function score(e){const missing=wanted.filter(g=>!coverage(chosen).find(x=>x.name===g).covered);const gain=(e.primaryMuscles||[]).filter(g=>missing.includes(g)).length;const pattern=e.movementPattern||'other';const n=chosen.filter(x=>x.movementPattern===pattern).length;const patternBonus=patterns.includes(pattern)&&!n?9:0;const compound=e.compound?5:0;const overlap=n*22;const goalBonus=!mixed&&(e.category===s.goal)?12:0;
+   let backBonus=0, backPenalty=0;
+   if(s.limitations.includes('back')){
+    const hasMobility=chosen.some(x=>x.category==='Mobility'||(x.primaryMuscles||[]).includes('Mobilität'));
+    const hasCore=chosen.some(x=>(x.primaryMuscles||[]).includes('Bauch & Rumpf'));
+    if(!hasMobility&&(e.category==='Mobility'||(e.primaryMuscles||[]).includes('Mobilität')))backBonus+=18;
+    if(!hasCore&&(e.primaryMuscles||[]).includes('Bauch & Rumpf'))backBonus+=15;
+    if(e.impactLevel==='moderate'||e.category==='Kraft-Ausdauer')backPenalty+=8;
+   }
+   const tie=((hash(e.id)+variant*17)%23)/25;return gain*12+patternBonus+compound+goalBonus-overlap+backBonus-backPenalty+tie;}
   while(chosen.length<9){const candidates=pool.filter(e=>!chosen.some(x=>x.id===e.id)&&spent+prescription(e,s).estimatedSeconds<=budget);if(!candidates.length)break;candidates.sort((a,b)=>score(b)-score(a));const best=candidates[0];if(chosen.length>=3&&score(best)<1)break;chosen.push(best);spent+=prescription(best,s).estimatedSeconds;}
   chosen.sort((a,b)=>Number(!!b.compound)-Number(!!a.compound));
   return {title:'Dein individueller Trainingsplan',profile:`${s.age} · ${s.fitness} · ${s.goal}`,duration,warmupMinutes:warmup,cooldownMinutes:cooldown,estimatedMinutes:Math.ceil((spent/60)+warmup+cooldown),exercises:chosen,coverage:coverage(chosen),rest:'Pausen pro Übung',safety:'Die Auswahl ist keine medizinische Eignungsprüfung. Bei erheblichen Einschränkungen Übungen fachlich freigeben lassen.',variant};
